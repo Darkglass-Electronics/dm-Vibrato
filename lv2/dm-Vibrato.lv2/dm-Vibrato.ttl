@@ -15,7 +15,7 @@
 	lv2:name "Audio" .
 
 <urn:darkglass:dm-Vibrato>
-	a lv2:Plugin , lv2:ModulatorPlugin ;
+	a lv2:Plugin , lv2:ModulatorPlugin , dg:ModulationBlock ;
 	dg:abbreviation "VIB" ;
 	doap:name "Vibralis Vibrato" ;
 	doap:license <http://spdx.org/licenses/GPL-3.0.html> ;

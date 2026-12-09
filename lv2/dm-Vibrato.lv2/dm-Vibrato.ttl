@@ -31,6 +31,8 @@
 	rdfs:comment """
 A mono vibrato effect.
 """ ;
+	lv2:minorVersion 0 ;
+	lv2:microVersion 0 ;
 	lv2:optionalFeature lv2:hardRTCapable ;
 	lv2:port [
 		a lv2:AudioPort, lv2:InputPort ;

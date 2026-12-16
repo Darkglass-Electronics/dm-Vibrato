@@ -6,8 +6,11 @@ A mono vibrato effect written in Rust.
 
 **This is a forked version for use within Darkglass which modifies the LV2 version.**  
 **The URI has also been changed as to not conflict with the original.**
+**Note separate license for the added artwork.**
 
 List of changes so far:
+- Added dg:blockImageOn, dg:blockImageOff and the respective artwork assets, for Anagram
+- Added dg:ModulationBlock, for Anagram
 - Added dg:abbreviation, for Anagram
 - Added lv2:enabled control, for smooth bypass
 - Removed "chance" control
